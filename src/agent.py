@@ -1,4 +1,3 @@
-# agent.py
 from pathlib import Path
 
 from smolagents import CodeAgent, LiteLLMModel, PromptTemplates, ToolCallingAgent
@@ -55,12 +54,11 @@ def create_f1_agent():
     8. Для исторических данных используй f1_data_analysis
     """
 
-  # Может называться по-другому в твоей версии
 
     agent = ToolCallingAgent(
         tools=[openf1_tool, data_tool],
         model=model,
-        max_steps=2,  # Максимум 2 шага — вызвать инструмент и ответить
+        #max_steps=4
     )
 
 

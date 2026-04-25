@@ -1,9 +1,3 @@
-# data/fetch_data.py
-"""
-Скрипт для скачивания исторических данных F1 с Kaggle.
-Требуется установить kagglehub: pip install kagglehub
-"""
-
 import kagglehub
 import pandas as pd
 import os
@@ -15,7 +9,7 @@ def download_f1_data():
 
     print("Скачиваем датасет Formula 1 World Championship (1950-2024)...")
 
-    # Скачиваем последнюю версию датасета
+
     path = kagglehub.dataset_download("rohanrao/formula-1-world-championship-1950-2020")
 
     print(f"Данные скачаны в: {path}")
